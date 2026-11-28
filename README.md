@@ -1,5 +1,9 @@
 # NYC Restaurant Health Inspection Analysis 
 
+## SQL inspection analytics
+
+The [SQLite project](sql-inspection-analytics/) includes a relational schema, reproducible demo data, and three reports for monthly critical-violation rates, repeat violations, and score changes. Run the reports with Python's standard library. The SQL demo uses synthetic data.
+
 # Project OVerview 
 This Project analyzes the NYC Open Data DOHMH Restaurant Inspection Results to uncover trends in health violations across the five boroughs with a  specific focus on  identifying pest-related compliance patterns 
 
